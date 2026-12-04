@@ -102,13 +102,13 @@ sudo ssh opc@140.245.10.192
 Install a skill:
 
 ```
-gh skill install ashish16052/config friday
+gh skill install ashish16052/dotconfig friday
 ```
 
 Another way:
 
 ```
-npx skills add ashish16052/config --skill friday
+npx skills add ashish16052/dotconfig --skill friday
 ```
 
 By hand: copy a skill's folder, such as `skills/friday`, into your skills folder.
