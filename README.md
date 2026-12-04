@@ -97,3 +97,18 @@ sudo ssh-add --apple-use-keychain ~/.ssh/ssh-key-2025-07-24.key
 sudo ssh opc@140.245.10.192
 ```
 
+# Skills
+
+Install a skill:
+
+```
+gh skill install ashish16052/config friday
+```
+
+Another way:
+
+```
+npx skills add ashish16052/config --skill friday
+```
+
+By hand: copy a skill's folder, such as `skills/friday`, into your skills folder.
