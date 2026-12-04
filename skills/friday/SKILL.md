@@ -27,7 +27,7 @@ Tell the people waiting, hand over the result, and put dates on Calendar. Calend
 
 ## 5. Keep
 
-File only what is finished in Drive, by what it is about, in a few broad folders. Bulky material like recordings is found by search, not sorted. Old material stays in Notion, which is read-only: searched, never added to.
+Two homes, split by what the thing is. Written knowledge that teammates and agents read lives in Notion, as one page shared by link. Raw and bulky material like recordings, transcripts, decks and exports goes into Drive unsorted and is found by search. Never store the same thing in both: the Notion page links to the file in Drive.
 
 ## Small automation
 
